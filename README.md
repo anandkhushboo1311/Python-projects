@@ -1,4 +1,5 @@
 🌦️ Weather Forecasting Using Machine Learning
+
 Project Overview
 This project uses historical weather data and Ridge Regression to predict the maximum temperature for the following day. It incorporates time-series analysis, data preprocessing, feature engineering and backtesting to evaluate forecasting performance.
 Objectives
